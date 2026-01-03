@@ -1,0 +1,18 @@
+# Core app
+streamlit==1.40.2
+python-dotenv==1.0.1
+
+# LangChain + OpenAI
+openai==1.57.4
+tiktoken==0.8.0
+langchain==0.3.8
+langchain-community==0.3.8
+langchain-openai==0.2.9
+
+# PDF loading
+pypdf==5.1.0
+
+# Vector store (pick one; both included for convenience)
+faiss-cpu==1.9.0.post1
+chromadb==0.5.23
+
